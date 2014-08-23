@@ -8,6 +8,7 @@ A web application to make life easier on Dungeon masters.
 * AngularJS 1.3
 * Angular UI Bootstrap 0.9
 * Bootstrap 3.2
+* Animate.css
 
 ### Back-end
 * RESTEasy 3.0
