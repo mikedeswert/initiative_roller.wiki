@@ -9,6 +9,7 @@ A web application to make life easier on Dungeon masters.
 * Angular UI Bootstrap 0.9
 * Bootstrap 3.2
 * Animate.css
+* angular-panhandler
 
 ### Back-end
 * RESTEasy 3.0
