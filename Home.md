@@ -5,6 +5,8 @@ A web application to make life easier on Dungeon masters.
 ## Technologies
 
 ### Front-end
+* Stomp
+* SockJS
 * AngularJS 1.3
 * angular-panhandler
 * ngDraggable
@@ -14,7 +16,9 @@ A web application to make life easier on Dungeon masters.
 * Less
 
 ### Back-end
-* RESTEasy 3.0
-* Guice
+* Spring 4.0 (webmvc, messaging, websocket, aop)
+* AspectJ
+* Jackson
+* Javax (websocket-api, servlet-api)
 
 
