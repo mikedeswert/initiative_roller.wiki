@@ -10,8 +10,9 @@ Go to [this](https://trello.com/b/aoKFO87R/initiative-roller)Trello board to che
 ## Technologies
 
 ### Front-end
-* Stomp
-* SockJS
+* Web sockets
+** Stomp
+** SockJS
 * AngularJS 1.3
 * angular-panhandler
 * ngDraggable
