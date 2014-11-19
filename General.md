@@ -1,6 +1,6 @@
 # Initiative Roller
 
-A web application to make life easier on Dungeon masters.
+A pet project of mine to make life easier on Dungeon masters.
 
 ## Progress
 
