@@ -4,7 +4,7 @@ A web application to make life easier on Dungeon masters.
 
 ## Progress
 
-Want to see whet I'm currently working on?
+Want to see what I'm currently working on?
 Go to [this](https://trello.com/b/aoKFO87R/initiative-roller)Trello board to check the progress.
 
 ## Technologies
