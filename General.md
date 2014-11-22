@@ -24,9 +24,10 @@ Go to [this](https://trello.com/b/aoKFO87R/initiative-roller)Trello board to che
  * Less
 
 ### Back-end
-* Spring 4.0 (webmvc, messaging, websocket, aop)
+* Spring 4.0 (webmvc, messaging, websocket, aop, data-mongodb)
 * AspectJ
 * Jackson
 * Javax (websocket-api, servlet-api)
+* MongoDB
 
 
