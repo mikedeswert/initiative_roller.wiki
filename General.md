@@ -30,4 +30,10 @@ Go to [this](https://trello.com/b/aoKFO87R/initiative-roller)Trello board to che
 * Javax (websocket-api, servlet-api)
 * MongoDB
 
+### Build, Test & Deploy
+* Maven
+* Grunt
+* Bower
+* Karma
+* Protractor
 
